@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Models - large binary weights
+models/*.pth
+models/*.onnx
+models/*.engine
+
+# Outputs
+output/
+frames/
+*.mp4
+*.mov
+*.avi
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local config
+.env
+
+# Local user settings (device preference, future toggles)
+config.json

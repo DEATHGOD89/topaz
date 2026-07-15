@@ -1,0 +1,28 @@
+# requirements.txt
+#
+# Pinned for reproducible installs.  Tested against Python 3.11 on Windows 10.
+#
+# Upgrade policy: bump exactly one pin at a time, run `make test`, then commit.
+
+# Core AI / ML stack (torch-directml ships its own torch + torchvision)
+torch-directml==0.2.5.dev240914
+
+# Real-ESRGAN (must be paired with the matching basicsr release)
+realesrgan==0.3.0
+basicsr==1.4.2
+
+# Face restoration (optional - only needed if face_enhance=True)
+gfpgan==1.3.8
+
+# UI
+gradio==6.20.0
+
+# Imaging / video
+Pillow==12.3.0
+numpy==2.4.6
+opencv-python-headless==5.0.0.93
+tqdm==4.68.4
+
+# Test-only
+pytest==8.3.3
+ruff==0.6.8

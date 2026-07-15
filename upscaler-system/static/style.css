@@ -1,0 +1,77 @@
+/* static/style.css - premium dark theme for the upscaler UI */
+
+:root {
+    --primary: #6C63FF;
+    --primary-dark: #5A52D5;
+    --bg: #0a0a0f;
+    --surface: #1a1a2e;
+    --surface-light: #2a2a45;
+    --text: #e8e8f0;
+}
+
+.gradio-interface {
+    background: var(--bg) !important;
+    color: var(--text) !important;
+}
+
+.tabs {
+    background: transparent !important;
+}
+
+.tab-nav {
+    background: var(--surface) !important;
+    border-radius: 12px !important;
+    padding: 4px !important;
+}
+
+.tab-nav button {
+    color: var(--text) !important;
+    background: transparent !important;
+    border-radius: 8px !important;
+    padding: 10px 24px !important;
+    font-weight: 500 !important;
+}
+
+.tab-nav button.selected {
+    background: var(--primary) !important;
+    color: white !important;
+}
+
+#image-input, #image-output {
+    border-radius: 16px !important;
+    border: 2px solid var(--surface-light) !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4) !important;
+}
+
+.gr-box {
+    background: var(--surface) !important;
+    border-radius: 12px !important;
+    border: 1px solid var(--surface-light) !important;
+    padding: 16px !important;
+}
+
+.slider-wrap {
+    background: var(--surface-light) !important;
+    border-radius: 8px !important;
+}
+
+.primary-btn {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark)) !important;
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 16px 32px !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    color: white !important;
+    transition: transform 0.2s !important;
+}
+
+.primary-btn:hover {
+    transform: scale(1.02) !important;
+}
+
+/* Comparison slider */
+.Comparison-slider {
+    border-radius: 12px !important;
+    overflow: hidden !important;
+}

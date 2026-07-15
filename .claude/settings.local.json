@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__codex-skill-mcp__codex_start",
+      "mcp__codex-skill-mcp__codex_next_step",
+      "mcp__codex-skill-mcp__codex_blueprint_status",
+      "mcp__codex-skill-mcp__codex_complete_step",
+      "mcp__codex-skill-mcp__codex_deep_scan",
+      "mcp__codex-skill-mcp__codex_enforce"
+    ]
+  }
+}
